@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* border: 1px solid black; */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    align-items: center;
+}
+
+.nav-left p {
+    padding: 10px;
+    text-align: center;
+}
+
+.nav-right p {
+    padding: 10px;
+    text-align: center;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: 1px solid blue;
+    border-radius: 3px;
+    padding: 10px;
+}
+
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.english {
+    color: blue;
+    text-decoration: underline;
+}
+
+.container-2 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 150px;
+}
+
+.google {
+    text-align: center;
+    margin: 20px;
+}
+
+.google-2 {
+    height: 120px;
+}
+
+.apps {
+    width: 30px;
+}
+
+
+.search {
+    width: 40%;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid gray;
+    border-radius: 25px;
+    margin: 10px;
+}
+
+input {
+    flex: 2;
+    border: 0;
+    outline: 0;
+}
+.micro,
+.glass {
+    height: 30px;
+    margin: 5px;
+}
+
+
+.buttons {
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-align: center;
+    margin: 10px;
+}
+
+.button-1,
+.button-2 {
+    background-color: gainsboro;
+    border: 1px solid gainsboro;
+    color: grey;
+    margin: 5px;
+}
+
+.text {
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    /* text-align: center; */
+    /* justify-content: space-between; */
+    background-color: gainsboro;
+}
+
+.underFooter {
+    display: flex;
+    justify-content: space-between;
+}
+
+.top {
+    padding: 20px;
+}
+
+.left-bottom {
+    display: flex;
+    flex-direction: row;
+}
+
+.left-bottom p {
+    padding: 20px;
+
+}
+
+.right-bottom {
+    display: flex;
+    flex-direction: row;
+}
+
+.right-bottom p {
+    padding: 20px;
+}
+
+a,button {
+    transition: all 0.3s ease 0s;
+}
+
+.other:hover {
+    color: blue;
+}
+
+.english:hover {
+    color: blueviolet;
+}
+
+button:hover {
+    background-color: blue;
+    color: white;
+}
